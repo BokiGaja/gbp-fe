@@ -6,10 +6,6 @@
     "visitWebsite": "Visit Website",
     "meetOurPartners": "Meet Our Partners",
     "productsTitle": "Products & Services",
-    "coFounderTitle": "On the shoulders of giants, we build the future of defense.",
-    "coFounderBody": "The founding of our company represents more than just a beginning – it is a vision built on innovation, trust, and determination to advance the military industry. Our goal is to develop technologies and solutions that not only meet but set new standards in the field of defense.",
-    "coFounderName": "Budimir Gajic",
-    "coFounderRole": "Co-Founder and Director",
     "events": {
       "title": "Events",
       "readAll": "Read all"
@@ -40,13 +36,6 @@
       "title": "Company specialized in a wide range of security services",
       "title2": "a licensed industry leader",
       "description": "Our cutting-edge armored vehicles deliver unparalleled protection and performance."
-    },
-    "meetOurFaces": {
-      "title": "Meet our faces",
-      "coFounderGBP": "Co-Founder and Director of GBP",
-      "coFounderIdair": "Co-Founder of Idair",
-      "coFounderDJSpot": "Co-Founder of D.J. Spot",
-      "directorIdair": "Co-Founder of GBP"
     },
     "licensedLeader": {
       "title": "Licensed Leader in",

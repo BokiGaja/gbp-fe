@@ -6,10 +6,6 @@
     "visitWebsite": "Poseti sajt",
     "meetOurPartners": "Upoznajte naše partnere",
     "productsTitle": "Proizvodi i Servisi",
-    "coFounderTitle": "Na ramenima divova gradimo budućnost odbrane.",
-    "coFounderBody": "Osnivanje naše kompanije predstavlja više od samog početka – to je vizija zasnovana na inovacijama, poverenju i odlučnosti da unapredimo vojnu industriju. Naš cilj je da razvijamo tehnologije i rešenja koja ne samo da ispunjavaju, već i postavljaju nove standarde u oblasti odbrane.",
-    "coFounderName": "Budimir Gajić",
-    "coFounderRole": "Suosnivač i direktor",
     "events": {
       "title": "Događaji",
       "readAll": "Pogledaj sve"
@@ -40,13 +36,6 @@
       "title": "Kompanija specijalizovana za širok spektar usluga u oblasti bezbednosti",
       "title2": "licencirani lider u industriji",
       "description": "Naša najsavremenija oklopna vozila pružaju neuporedivu zaštitu i performanse."
-    },
-    "meetOurFaces": {
-      "title": "Upoznajte naše ljude",
-      "coFounderGBP": "Suosnivač i direktor GBP-a",
-      "coFounderIdair": "Suosnivač Idair-a",
-      "coFounderDJSpot": "Suosnivač D.J. Spot-a",
-      "directorIdair": "Suosnivač GBP-a"
     },
     "licensedLeader": {
       "title": "Licencirani lider u",
